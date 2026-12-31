@@ -1,0 +1,28 @@
+{
+  "name": "greenhouse-iot-fan-dashboard",
+  "private": true,
+  "version": "1.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "embed": "node ../tools/embed_frontend.mjs"
+  },
+  "dependencies": {
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "lucide-react": "1.96.0",
+    "preact": "11.3.0",
+    "tailwind-merge": "2.6.2"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "2.10.6",
+    "autoprefixer": "10.4.20",
+    "postcss": "8.4.49",
+    "tailwindcss": "3.4.19",
+    "tailwindcss-animate": "1.0.7",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}
