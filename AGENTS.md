@@ -26,3 +26,4 @@ If the supplied dashboard template is insufficient or required new elements make
 - duplication of functions like buttons, redundancies and like
 - avoid adding notes, labels, cards that only a developer is familiar with
 - avoid exposing the cpu used and other critical data that anyone can reverse engineer
+- avoid reinventing if it already exist on the code and dashboard folder
