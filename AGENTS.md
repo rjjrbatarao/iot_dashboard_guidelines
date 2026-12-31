@@ -11,6 +11,7 @@ regardless of project use cases preserving
 - dashboard/cards ayout animation and its items color themes and sizes,
 - settings layout animation and its items color themes, positioning and sizes,
 - animations, icons, login card, what ever applicable to a new project that uses the same functionality is 1:1 replicated
+- reuse similar functions from the code, or dashboar folder whenever applicable, necessary and is required by the project
 for example the wifi, pins, relays, firmware update, debugging, signout and etc with high degree of aplicability to current project to the end users of the web dashboard.
 Aways don't assume, ask for guidance whenever your decisions deviate to the orginal folder templates or creating new pages not listed on the template. As for the elements 
 colors styling roundness and animations pull the exact js code snippets from the dashboard folder, refer to the theming folder for the frontend guidelines. 
